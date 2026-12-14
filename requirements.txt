@@ -1,0 +1,2 @@
+# Nothing is required to run the pilot. This is only for the chart:
+matplotlib>=3.5

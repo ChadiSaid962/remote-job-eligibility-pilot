@@ -1,0 +1,6 @@
+# job data (raw downloads and per-job files) belongs to Remotive and Himalayas: never commit it
+data/
+
+__pycache__/
+*.pyc
+.DS_Store

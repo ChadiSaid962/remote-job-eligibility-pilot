@@ -1,0 +1,32 @@
+2026-12-14 15:15:22,320 INFO Pilot started: country=Lebanon, tech only=True
+2026-12-14 15:15:22,320 INFO Remotive: one request to https://remotive.com/api/remote-jobs
+2026-12-14 15:15:22,988 INFO Himalayas: offset 0 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:24,633 INFO Himalayas: offset 20 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:26,256 INFO Himalayas: offset 40 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:27,945 INFO Himalayas: offset 60 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:29,590 INFO Himalayas: offset 80 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:31,227 INFO Himalayas: offset 100 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:32,861 INFO Himalayas: offset 120 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:34,568 INFO Himalayas: offset 140 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:36,318 INFO Himalayas: offset 160 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:38,066 INFO Himalayas: offset 180 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:39,720 INFO Himalayas: offset 200 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:41,369 INFO Himalayas: offset 220 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:42,984 INFO Himalayas: offset 240 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:44,715 INFO Himalayas: offset 260 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:46,381 INFO Himalayas: offset 280 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:48,062 INFO Himalayas: offset 300 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:50,734 INFO Himalayas: offset 320 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:52,430 INFO Himalayas: offset 340 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:54,161 INFO Himalayas: offset 360 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:55,852 INFO Himalayas: offset 380 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:57,506 INFO Himalayas: offset 400 -> 20 jobs (total available: 126497)
+2026-12-14 15:15:59,412 INFO Himalayas: offset 420 -> 20 jobs (total available: 126497)
+2026-12-14 15:16:01,060 INFO Himalayas: offset 440 -> 20 jobs (total available: 126497)
+2026-12-14 15:16:02,933 INFO Himalayas: offset 460 -> 20 jobs (total available: 126497)
+2026-12-14 15:16:04,645 INFO Himalayas: offset 480 -> 20 jobs (total available: 126497)
+2026-12-14 15:16:06,188 INFO Fetched 512 postings (Remotive 12, Himalayas 500)
+2026-12-14 15:16:06,191 INFO Kept 146 tech postings
+2026-12-14 15:16:06,192 INFO Removed 8 duplicates; 138 postings left
+2026-12-14 15:16:09,123 INFO Chart saved to /Users/chadisaid/PycharmProjects/remote-job-eligibility-pilot/results/pilot_2026-12-14.png
+2026-12-14 15:16:09,125 INFO Done. Files are in /Users/chadisaid/PycharmProjects/remote-job-eligibility-pilot/results
